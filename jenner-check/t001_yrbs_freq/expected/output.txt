@@ -1,0 +1,177 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: project
+Observations:  25
+Variables:     6
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  -----
+  1  Q2         Num      8          
+  2  Q28        Num      8          
+  3  Q41        Num      8          
+  4  Q95        Num      8          
+  5  Q98        Num      8          
+  6  QNILLICT   Num      8          
+
+-------------------------------------------------------------------------------
+
+
+  Obs  Q28  Q2  QNILLICT  Q41  Q95  Q98
+-----  ---  --  --------  ---  ---  ---
+    1    1   1         2    1    1    2
+    2    2   2         1    3    4    1
+    3    1   1         2    2    7    2
+    4    3   2         2    1    1    1
+    5    1   1         1    4    8    2
+    6    1   2         2    1    2    2
+    7    4   1         2    5    3    1
+    8    1   2         1    1    1    2
+    9    2   1         2    2    6    1
+   10    1   1         2    1    5    2
+   11    1   2         2    3    1    2
+   12    5   1         1    6    2    1
+   13    1   1         2    1    8    2
+   14    2   2         2    2    4    2
+   15    1   1         2    1    1    1
+   16    3   2         1    7    3    2
+   17    1   1         2    1    7    2
+   18    1   2         2    4    1    1
+   19    2   1         2    1    2    2
+   20    1   2         2    1    6    2
+   21    1   1         1    2    1    1
+   22    4   2         2    1    5    2
+   23    1   1         2    3    8    2
+   24    1   2         2    1    1    2
+   25    5   1         2    1    4    1
+
+                                                        Suicide
+
+                                                   The FREQ Procedure
+
+                                 Cumulative    Cumulative
+Q28    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+1             15     60.00           15        60.00
+2              4     16.00           19        76.00
+3              2      8.00           21        84.00
+4              2      8.00           23        92.00
+5              2      8.00           25       100.00
+                                                         Gender
+
+                                                   The FREQ Procedure
+
+                                Cumulative    Cumulative
+Q2    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------
+1            14     56.00           14        56.00
+2            11     44.00           25       100.00
+                                                        Drug Use
+
+                                                   The FREQ Procedure
+
+                                      Cumulative    Cumulative
+QNILLICT    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+1                   6     24.00            6        24.00
+2                  19     76.00           25       100.00
+                                                    Current Alcohol
+
+                                                   The FREQ Procedure
+
+                                 Cumulative    Cumulative
+Q41    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+1             13     52.00           13        52.00
+2              4     16.00           17        68.00
+3              3     12.00           20        80.00
+4              2      8.00           22        88.00
+5              1      4.00           23        92.00
+6              1      4.00           24        96.00
+7              1      4.00           25       100.00
+                                                        Exercise
+
+                                                   The FREQ Procedure
+
+                                 Cumulative    Cumulative
+Q95    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+1              8     32.00            8        32.00
+2              3     12.00           11        44.00
+3              2      8.00           13        52.00
+4              3     12.00           16        64.00
+5              2      8.00           18        72.00
+6              2      8.00           20        80.00
+7              2      8.00           22        88.00
+8              3     12.00           25       100.00
+                                                     Concentration
+
+                                                   The FREQ Procedure
+
+                                 Cumulative    Cumulative
+Q98    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+1              9     36.00            9        36.00
+2             16     64.00           25       100.00
+                                                     Concentration
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: df
+Observations:  25
+Variables:     12
+
+Variables (in alphabetical order):
+
+  #  Variable     Type    Len  Format  Label
+---  -----------  ----  -----  ------  -----
+  1  ALCOHOLUSE    Num      8          
+  2  CONCENTRATE   Num      8          
+  3  DRUGUSE       Num      8          
+  4  EXCERCISE     Num      8          
+  5  GENDER        Num      8          
+  6  Q2            Num      8          
+  7  Q28           Num      8          
+  8  Q41           Num      8          
+  9  Q95           Num      8          
+ 10  Q98           Num      8          
+ 11  QNILLICT      Num      8          
+ 12  SUICIDE       Num      8          
+
+-------------------------------------------------------------------------------
+
+                                                     Concentration
+
+
+  Obs  Q28  SUICIDE  Q2  GENDER  QNILLICT  DRUGUSE  Q41  ALCOHOLUSE  Q95  EXCERCISE  Q98  CONCENTRATE
+-----  ---  -------  --  ------  --------  -------  ---  ----------  ---  ---------  ---  -----------
+    1    1        0   1       0         2        0    1           0    1          0    2            0
+    2    2        1   2       1         1        1    3           1    4          1    1            1
+    3    1        0   1       0         2        0    2           1    7          1    2            0
+    4    3        1   2       1         2        0    1           0    1          0    1            1
+    5    1        0   1       0         1        1    4           1    8          1    2            0
+    6    1        0   2       1         2        0    1           0    2          1    2            0
+    7    4        1   1       0         2        0    5           1    3          1    1            1
+    8    1        0   2       1         1        1    1           0    1          0    2            0
+    9    2        1   1       0         2        0    2           1    6          1    1            1
+   10    1        0   1       0         2        0    1           0    5          1    2            0
+   11    1        0   2       1         2        0    3           1    1          0    2            0
+   12    5        1   1       0         1        1    6           1    2          1    1            1
+   13    1        0   1       0         2        0    1           0    8          1    2            0
+   14    2        1   2       1         2        0    2           1    4          1    2            0
+   15    1        0   1       0         2        0    1           0    1          0    1            1
+   16    3        1   2       1         1        1    7           1    3          1    2            0
+   17    1        0   1       0         2        0    1           0    7          1    2            0
+   18    1        0   2       1         2        0    4           1    1          0    1            1
+   19    2        1   1       0         2        0    1           0    2          1    2            0
+   20    1        0   2       1         2        0    1           0    6          1    2            0
+   21    1        0   1       0         1        1    2           1    1          0    1            1
+   22    4        1   2       1         2        0    1           0    5          1    2            0
+   23    1        0   1       0         2        0    3           1    8          1    2            0
+   24    1        0   2       1         2        0    1           0    1          0    2            0
+   25    5        1   1       0         2        0    1           0    4          1    1            1
