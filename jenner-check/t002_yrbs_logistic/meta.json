@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_yrbs_logistic",
+  "source_file": "Final Project.sas",
+  "source_blob_sha": "f91b9543282c1d8d13326d2300b90420f867762d",
+  "source_commit": "03761d0997280ec37a368e015bc9653c0064a9ca",
+  "notes": "Adapted from lines 1-83 (data build) and 163-170 (the 'Check for confounding' PROC LOGISTIC model) of Final Project.sas: recodes SUICIDE/GENDER/DRUGUSE/ALCOHOLUSE/EXCERCISE/CONCENTRATE from the six YRBS-coded source columns, then fits a binary logistic model for SUICIDE on all five control/exposure variables with CLASS ref levels and an ODDSRATIO statement for GENDER, matching the source script's confounding-check model. The original read yrbs2019.sas7bdat via a hardcoded libname; this bundle uses the same 25-row inline DATALINES mock as t001_yrbs_freq (runner uploads only SAS source text, no data files). Comparisons against the recode variables were changed from quoted character literals to numeric literals to match the mock data's numeric INPUT statement; the CLASS/MODEL/ODDSRATIO logic is unchanged from the source."
+}
